@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bowlmoments | Healthy Veg Meals</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero" id="home">
+    <nav class="nav container">
+      <h1 class="logo">Bowlmoments</h1>
+      <ul class="nav-links">
+        <li><a href="#products">Products</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">🌙</button>
+    </nav>
+
+    <div class="hero-content container">
+      <div>
+        <p class="tag">Fresh • Veg • Nourishing</p>
+        <h2>Healthy Veg Meals & Snacks, Made Beautifully</h2>
+        <p>
+          Discover vibrant soups, crunchy salads, wholesome toast, and signature healthy bowls
+          crafted for taste and wellness.
+        </p>
+        <a href="#products" class="cta-btn">Explore Menu</a>
+      </div>
+      <img
+        src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1200&q=80"
+        alt="Colorful healthy vegetarian bowl"
+      />
+    </div>
+  </header>
+
+  <main>
+    <section id="products" class="products container">
+      <h3>Our Best Sellers</h3>
+      <p class="section-sub">Wholesome meals made from fresh ingredients.</p>
+
+      <div class="product-grid" id="productGrid">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1000&q=80" alt="Warm tomato vegetable soup" />
+          <div class="card-content">
+            <h4>Garden Soup</h4>
+            <p>Comforting tomato-herb soup loaded with seasonal vegetables.</p>
+            <span class="price">$8.99</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1000&q=80" alt="Fresh green salad bowl" />
+          <div class="card-content">
+            <h4>Green Glow Salad</h4>
+            <p>Crisp greens, avocado, cucumber, seeds, and citrus dressing.</p>
+            <span class="price">$10.49</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=1000&q=80" alt="Avocado toast with toppings" />
+          <div class="card-content">
+            <h4>Avocado Power Toast</h4>
+            <p>Multigrain toast topped with smashed avocado, sprouts, and chili flakes.</p>
+            <span class="price">$7.99</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1000&q=80" alt="Healthy bowl with grains and veggies" />
+          <div class="card-content">
+            <h4>Rainbow Healthy Bowl</h4>
+            <p>Quinoa, roasted veggies, chickpeas, and tahini drizzle.</p>
+            <span class="price">$12.49</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <div class="container about-wrap">
+        <img
+          src="https://images.unsplash.com/photo-1482049016688-2d3e1b311543?auto=format&fit=crop&w=1200&q=80"
+          alt="Healthy food preparation"
+        />
+        <div>
+          <h3>Why Bowlmoments?</h3>
+          <p>
+            We focus on clean vegetarian ingredients, balanced nutrition, and flavors you actually crave.
+            Every meal is prepared fresh and designed to make healthy eating easy and exciting.
+          </p>
+          <ul>
+            <li>100% vegetarian menu</li>
+            <li>Freshly prepared every day</li>
+            <li>High-protein and fiber-rich options</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="footer">
+    <div class="container footer-wrap">
+      <div>
+        <h4>Bowlmoments</h4>
+        <p>Eat healthy. Feel amazing.</p>
+      </div>
+      <form id="newsletterForm" class="newsletter">
+        <label for="email">Get weekly healthy offers</label>
+        <div>
+          <input id="email" type="email" placeholder="Enter your email" required />
+          <button type="submit">Subscribe</button>
+        </div>
+        <small id="formMessage" aria-live="polite"></small>
+      </form>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,274 @@
+:root {
+  --bg: #f6fbf7;
+  --surface: #ffffff;
+  --text: #1d2b22;
+  --muted: #5b6e62;
+  --primary: #3a9d5d;
+  --primary-dark: #2e7e4a;
+  --shadow: 0 12px 35px rgba(18, 62, 37, 0.12);
+}
+
+body.dark {
+  --bg: #111815;
+  --surface: #1a2420;
+  --text: #edf5ef;
+  --muted: #b8c8be;
+  --primary: #72d494;
+  --primary-dark: #4cb772;
+  --shadow: 0 12px 35px rgba(0, 0, 0, 0.35);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.container {
+  width: min(1100px, 92%);
+  margin: 0 auto;
+}
+
+.hero {
+  background: linear-gradient(140deg, rgba(58, 157, 93, 0.12), rgba(255, 255, 255, 0));
+  padding-bottom: 3rem;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.2rem 0;
+}
+
+.logo {
+  margin: 0;
+  font-size: 1.4rem;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.2rem;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: var(--text);
+  font-weight: 500;
+}
+
+.theme-toggle {
+  border: 0;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  border-radius: 999px;
+  width: 2.4rem;
+  height: 2.4rem;
+  cursor: pointer;
+}
+
+.hero-content {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  align-items: center;
+  gap: 2rem;
+  padding-top: 1rem;
+}
+
+.tag {
+  color: var(--primary-dark);
+  font-weight: 600;
+  margin-bottom: 0.2rem;
+}
+
+.hero-content h2 {
+  font-size: clamp(1.8rem, 4vw, 3rem);
+  line-height: 1.2;
+  margin: 0.2rem 0 0.8rem;
+}
+
+.hero-content img,
+.about img,
+.card img {
+  width: 100%;
+  border-radius: 1rem;
+  object-fit: cover;
+}
+
+.hero-content img {
+  min-height: 340px;
+  box-shadow: var(--shadow);
+}
+
+.cta-btn {
+  display: inline-block;
+  margin-top: 1rem;
+  background: var(--primary);
+  color: #fff;
+  text-decoration: none;
+  padding: 0.75rem 1.25rem;
+  border-radius: 0.6rem;
+  font-weight: 600;
+}
+
+.products {
+  padding: 3.5rem 0 2rem;
+}
+
+.products h3,
+.about h3 {
+  font-size: 1.9rem;
+  margin-bottom: 0.2rem;
+}
+
+.section-sub {
+  color: var(--muted);
+  margin-top: 0;
+}
+
+.product-grid {
+  margin-top: 1.4rem;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+}
+
+.card {
+  background: var(--surface);
+  border-radius: 1rem;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  transition: transform 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  height: 180px;
+}
+
+.card-content {
+  padding: 1rem;
+}
+
+.card-content h4 {
+  margin: 0 0 0.4rem;
+}
+
+.card-content p {
+  color: var(--muted);
+  font-size: 0.95rem;
+  min-height: 66px;
+}
+
+.price {
+  color: var(--primary-dark);
+  font-weight: 700;
+}
+
+.about {
+  padding: 3rem 0;
+}
+
+.about-wrap {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  align-items: center;
+}
+
+.about ul {
+  padding-left: 1.1rem;
+}
+
+.footer {
+  background: var(--surface);
+  margin-top: 2rem;
+  border-top: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.footer-wrap {
+  padding: 1.7rem 0;
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.newsletter label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.45rem;
+}
+
+.newsletter input {
+  border: 1px solid #c5d7ca;
+  border-radius: 0.5rem;
+  padding: 0.55rem;
+  width: min(260px, 100%);
+}
+
+.newsletter button {
+  border: 0;
+  background: var(--primary);
+  color: #fff;
+  padding: 0.58rem 0.95rem;
+  margin-left: 0.4rem;
+  border-radius: 0.5rem;
+  cursor: pointer;
+}
+
+#formMessage {
+  display: block;
+  margin-top: 0.5rem;
+  color: var(--primary-dark);
+}
+
+@media (max-width: 960px) {
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero-content,
+  .about-wrap {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-content img {
+    min-height: 260px;
+  }
+}
+
+@media (max-width: 640px) {
+  .nav {
+    flex-wrap: wrap;
+    gap: 0.8rem;
+  }
+
+  .nav-links {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .product-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .newsletter button {
+    margin-left: 0;
+    margin-top: 0.6rem;
+    display: block;
+  }
+}
